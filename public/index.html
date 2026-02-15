@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Direktionsdienste – Theater</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Direktionsdienste</h1>
+      <p class="subtitle">Monatliche Eintragung – max. 10 Personen</p>
+    </header>
+
+    <nav class="month-nav">
+      <button id="prev-month" aria-label="Vorheriger Monat">&larr;</button>
+      <h2 id="current-month"></h2>
+      <button id="next-month" aria-label="Nächster Monat">&rarr;</button>
+    </nav>
+
+    <section class="signup-list" id="signup-list">
+      <div class="list-header">
+        <span class="col-nr">#</span>
+        <span class="col-name">Name</span>
+        <span class="col-role">Funktion</span>
+        <span class="col-phone">Telefon</span>
+        <span class="col-email">E-Mail</span>
+        <span class="col-action"></span>
+      </div>
+      <div id="entries"></div>
+      <div id="slots-info" class="slots-info"></div>
+    </section>
+
+    <section class="signup-form" id="signup-form">
+      <h3>Eintragen</h3>
+      <form id="form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="input-name">Name *</label>
+            <input type="text" id="input-name" required placeholder="Vor- und Nachname">
+          </div>
+          <div class="form-group">
+            <label for="input-role">Funktion</label>
+            <input type="text" id="input-role" placeholder="z.B. Regieassistenz">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="input-phone">Telefon</label>
+            <input type="tel" id="input-phone" placeholder="Telefonnummer">
+          </div>
+          <div class="form-group">
+            <label for="input-email">E-Mail</label>
+            <input type="email" id="input-email" placeholder="E-Mail-Adresse">
+          </div>
+        </div>
+        <button type="submit" id="submit-btn">Eintragen</button>
+      </form>
+    </section>
+
+    <div id="message" class="message" hidden></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
